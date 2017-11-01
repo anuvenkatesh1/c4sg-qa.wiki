@@ -10,13 +10,13 @@ New user registration with an invalid email address (any invalid format with '@'
 5) Click Sign Up
 6) Click OK in the Alert box that follows
 
-####Expected Result:
+#### Expected Result:
 'Invalid email address' error message should be displayed.
 
-####Actual Result:
+#### Actual Result:
 The user is getting registered and redirected to Home page. 
 
-####Notes: 
+#### Notes: 
 * Upon verification of the this email address registration by trying to sign up again with this invalid email address, 'The User already exists' error message is thrown confirming that this invalid email address got registered. 
 * Invalid email addresses without '@' don't get registered though and an "invalid' email address' message is thrown in such cases.
 ***
