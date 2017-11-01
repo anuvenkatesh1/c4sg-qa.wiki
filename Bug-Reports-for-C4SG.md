@@ -19,5 +19,7 @@ The user is getting registered and redirected to Home page.
 #### Notes: 
 * Upon verification of the this email address registration by trying to sign up again with this invalid email address, 'The User already exists' error message is thrown confirming that this invalid email address got registered. 
 * Invalid email addresses without '@' don't get registered though and an "invalid' email address' message is thrown in such cases.
+
+[Video recording of error](https://github.com/anuvenkatesh1/c4sg-qa/blob/master/c4sg_newuser_invalidEmail_error.mp4)
 ***
 
