@@ -22,4 +22,21 @@ The user is getting registered and redirected to Home page.
 
 [Video recording of error](https://github.com/anuvenkatesh1/c4sg-qa/blob/master/c4sg_newuser_invalidEmail_error.mp4)
 ***
+# [11/01/2017] [4.00 pm] 'Forgot Password' functionality issue
+## 'Forgot Password' with an invalid email address does not throw an error.
+
+#### Steps to Recreate:
+1) Go to App Home Page (http://dev.code4socialgood.org/)
+2) Click on Login/SignUp	
+3) Enter an invalid email address. (testgmail.com or test@gmai.co)
+
+#### Expected Result
+An invalid email address error should be thrown
+
+#### Actual Result
+A password reset link was sent to your email message is displayed.
+
+[Video recording of error]
+***
+
 
