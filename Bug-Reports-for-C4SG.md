@@ -1,0 +1,22 @@
+# [10/31/2017][4:30pm] New User Registration Issue
+## Description:
+New user registration with an invalid email address (any invalid format with '@') does not throw error message but redirects to Home Page instead.
+
+Steps to Recreate:
+1) Go to homepage (https://app.code4socialgood.org/) 
+2) Click on Log In/ Sign Up
+3) Enter an invalid email address such as test@gmail.co, test@gmailcom.
+4) Enter any password
+5) Click Sign Up
+6) Click OK in the Alert box that follows
+
+Expected Result:
+'Invalid email address' error message should be displayed.
+Actual Result:
+The user is getting registered and redirected to Home page. 
+
+Notes: 
+* Upon verification of the this email address registration by trying to sign up again with this invalid email address, 'The User already exists' error message is thrown confirming that this invalid email address got registered. 
+* Invalid email addresses without '@' don't get registered though and an "invalid' email address' message is thrown in such cases.
+***
+
