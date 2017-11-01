@@ -3,7 +3,7 @@
 New user registration with an invalid email address (any invalid format with '@') does not throw error message but redirects to Home Page instead.
 
 #### Steps to Recreate:
-1) Go to homepage (https://app.code4socialgood.org/) 
+1) Go to homepage (http://dev.code4socialgood.org/) 
 2) Click on Log In/ Sign Up
 3) Enter an invalid email address such as test@gmail.co, test@gmailcom.
 4) Enter any password
