@@ -29,6 +29,7 @@ The user is getting registered and redirected to Home page.
 1) Go to App Home Page (http://dev.code4socialgood.org/)
 2) Click on Login/SignUp	
 3) Enter an invalid email address. (testgmail.com or test@gmai.co)
+4) Click on the 'Forgot Password' link
 
 #### Expected Result
 An invalid email address error should be thrown
@@ -45,6 +46,7 @@ A password reset link was sent to your email message is displayed.
 1) Go to App Home Page (http://dev.code4socialgood.org/)
 2) Click on Login/SignUp	
 3) Enter an unregistered email address. (tester@gmail.com)
+4) Click on the 'Forgot Password' link
 
 #### Expected Result
 'User doesn't exist' error message is expected.
