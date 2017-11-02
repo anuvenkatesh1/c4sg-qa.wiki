@@ -37,7 +37,7 @@ An invalid email address error should be thrown
 #### Actual Result
 A password reset link was sent to your email message is displayed.
 
-[Video recording of error]
+[Video recording of error](https://github.com/anuvenkatesh1/c4sg-qa/blob/master/c4sg_forgotPW_invalidEmail.mp4)
 ***
 # [11/01/2017] [4.00 pm] 'Forgot Password' functionality issue 2
 ## Clicking on 'Forgot Password' with an unregistered email address is expected to throw a 'User doesn't exist' error message. Instead it displays the message that a 'Password reset link has been sent'.
@@ -54,6 +54,6 @@ A password reset link was sent to your email message is displayed.
 #### Actual Result
 'A password reset link was sent to your email' message is displayed.
 
-[Video recording of error]
+[Video recording of error](https://github.com/anuvenkatesh1/c4sg-qa/blob/master/c4sg_forgotpw_unregisteredEmail.mp4)
 ***
 
