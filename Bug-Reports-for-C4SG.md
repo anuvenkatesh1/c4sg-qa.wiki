@@ -56,4 +56,19 @@ A password reset link was sent to your email message is displayed.
 
 [Video recording of error](https://github.com/anuvenkatesh1/c4sg-qa/blob/master/c4sg_forgotpw_unregisteredEmail.mp4)
 ***
+# [11/03/2017][3:00 PM] Share Project Details via Email error
+## Sharing a project's details via Email opens to a blank page.
+#### Steps to recreate
+1) Go to App Home Page (http://dev.code4socialgood.org/)
+2) Click on 'Projects' in the top navigation
+3) Click on a random project link
+4) Click 'Share'
+5) Click on the 'email' icon
 
+#### Expected Result
+Open the default email application
+
+#### Actual Result
+Opens to a blank page
+
+[Video Recording of the error]
