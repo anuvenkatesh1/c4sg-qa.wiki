@@ -71,4 +71,4 @@ Open the default email application
 #### Actual Result
 Opens to a blank page
 
-[Video Recording of the error]
+[Video Recording of the error](https://github.com/anuvenkatesh1/c4sg-qa/blob/master/c4sg_shareProj_email.mp4)
